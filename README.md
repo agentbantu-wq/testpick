@@ -180,3 +180,19 @@ rather than silently ignored.
 - Not an LLM — selection is exact, from the import graph and naming.
 - Not a CI system — it emits a plan/matrix for the CI you already have.
 - Not a coverage tool — it selects by dependency, not by lines covered.
+
+## Citation
+
+If you use testpick in your work, please cite it using the metadata in [CITATION.cff](CITATION.cff) — GitHub's "Cite this repository" button uses the same file. Author: Shiva Sampathi.
+
+## Related tools
+
+Part of a small set of deterministic, local-first reliability tools by the same author:
+
+- [diffguard](https://github.com/agentbantu-wq/diffguard) — review a git diff the way a human signs off AI-generated code
+- [code-relay](https://github.com/agentbantu-wq/code-relay) — AI SRE reliability reviewer for code changes (error budgets, SLO and paging risk)
+- [promptlint](https://github.com/agentbantu-wq/promptlint) — scan a repo for hidden instructions aimed at AI agents
+
+## License
+
+MIT — see [LICENSE](LICENSE).
